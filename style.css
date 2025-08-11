@@ -1,0 +1,123 @@
+/* Reset básico para márgenes y paddings */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 30px;
+    background: linear-gradient(to right, #f0f4ff, #e0eaff);
+    color: #222;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+h2 {
+    color: #003080;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.input-group {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    width: 100%;
+    max-width: 400px;
+}
+
+label {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+input[type="number"] {
+    padding: 8px 12px;
+    font-size: 1rem;
+    border: 2px solid #007BFF;
+    border-radius: 6px;
+    width: 100px;
+    transition: border-color 0.3s ease;
+}
+
+input[type="number"]:focus {
+    border-color: #0056b3;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 20px;
+    width: 100%;
+    max-width: 400px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+    min-width: 140px;
+}
+
+.btn-primary {
+    background-color: #007BFF;
+    color: white;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background-color: #0056b3;
+    outline: none;
+}
+
+#resultado {
+    font-size: 1.4rem;
+    color: #007BFF;
+    font-weight: 700;
+    text-align: center;
+    min-height: 2em;
+}
+
+#error {
+    font-size: 1.2rem;
+    color: #d93025;
+    font-weight: 700;
+    margin-top: 10px;
+    text-align: center;
+    min-height: 2em;
+}
+
+/* Responsivo */
+@media (max-width: 450px) {
+    .input-group {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    button {
+        width: 100%;
+        min-width: auto;
+    }
+
+    input[type="number"] {
+        width: 100%;
+        max-width: 300px;
+    }
+}
